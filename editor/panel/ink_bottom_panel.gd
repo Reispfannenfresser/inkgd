@@ -7,7 +7,7 @@
 # See LICENSE in the project root for license information.
 # ############################################################################ #
 
-extends Control
+extends EditorDock
 
 # Hiding this type to prevent registration of "private" nodes.
 # See https://github.com/godotengine/godot-proposals/issues/1047

@@ -153,14 +153,12 @@ func _add_bottom_panel():
 	_panel = InkBottomPanel.instantiate()
 	_panel.editor_interface = _editor_interface
 	_panel.configuration = _configuration
-
-	_tool_button = add_control_to_bottom_panel(_panel, "Ink")
+	add_dock(_panel)
 
 
 func _remove_bottom_panel():
-	remove_control_from_bottom_panel(_panel)
+	remove_dock(_panel)
 	_panel.queue_free()
-
 
 ## Registers the script templates provided by the plugin.
 func _add_templates():
