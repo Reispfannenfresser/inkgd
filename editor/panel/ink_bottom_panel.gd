@@ -39,7 +39,6 @@ var _progress_texture: AnimatedTexture
 # ############################################################################ #
 
 @onready var _tab_container: TabContainer = $TabContainer
-@onready var _beta_button: LinkButton = $MarginContainer/LinkButton
 
 @onready var _story_panel = InkStoryPanelScene.instantiate()
 @onready var _preview_panel = InkPreviewPanelScene.instantiate()
@@ -75,17 +74,7 @@ func _ready():
 	_tab_container.add_child(_preview_panel)
 	_tab_container.add_child(_configuration_panel)
 
-	_beta_button.connect("pressed", Callable(self, "_open_github_issues"))
-
 	_set_minimum_panel_size()
-
-
-# ############################################################################ #
-# Signals Receivers
-# ############################################################################ #
-
-func _open_github_issues():
-	OS.shell_open("https://github.com/ephread/inkgd/issues/new?assignees=&labels=&template=bug_report.md")
 
 # ############################################################################ #
 # Private helpers
